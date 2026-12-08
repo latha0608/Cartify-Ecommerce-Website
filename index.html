@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CARTIFY | Premium Lifestyle Store</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        Complimentary shipping on orders above ₹1,999
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            cartify<span>.</span>
+        </a>
+
+        <nav class="nav-links">
+
+            <a href="index.html" class="active">Home</a>
+
+            <a href="pages/shop.html">Shop</a>
+
+            <a href="#categories">Categories</a>
+
+            <a href="#about">Our Story</a>
+
+        </nav>
+
+
+        <!-- NAV ACTIONS -->
+
+        <div class="nav-actions">
+
+            <a href="pages/wishlist.html" aria-label="Wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="pages/login.html" id="navAccountLink" aria-label="Login">
+                <i class="fa-regular fa-user"></i>
+                <span id="navUserName"></span>
+            </a>
+
+            <a href="pages/cart.html" class="cart-link" aria-label="Shopping cart">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                <span id="cartCount">0</span>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    THE ART OF EVERYDAY LIVING
+                </span>
+
+                <h1>
+                    Discover things<br>
+                    you'll <span>love.</span>
+                </h1>
+
+                <p>
+                    Thoughtfully selected essentials, timeless fashion
+                    and everyday luxuries — all in one place.
+                </p>
+
+                <a href="pages/shop.html" class="primary-btn">
+
+                    Explore Collection
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <div class="hero-note">
+
+                    <span>01</span>
+
+                    <span>Curated for your lifestyle</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200"
+                    alt="Premium lifestyle fashion collection"
+                >
+
+                <div class="hero-image-label">
+
+                    <span>NEW SEASON</span>
+
+                    <h3>
+                        Elevate<br>
+                        Your Everyday.
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- CATEGORIES SECTION -->
+
+        <section class="categories section-padding" id="categories">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        EXPLORE OUR WORLD
+                    </span>
+
+                    <h2>Shop by Category</h2>
+
+                </div>
+
+                <a href="pages/shop.html" class="text-link">
+
+                    View All
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <div class="category-grid">
+
+
+                <a href="pages/shop.html?category=Fashion" class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
+                        alt="Fashion"
+                    >
+
+                    <div class="category-info">
+
+                        <h3>Fashion</h3>
+
+                        <span>Explore Collection ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <a href="pages/shop.html?category=Electronics" class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=700"
+                        alt="Electronics"
+                    >
+
+                    <div class="category-info">
+
+                        <h3>Electronics</h3>
+
+                        <span>Explore Collection ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <a href="pages/shop.html?category=Accessories" class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700"
+                        alt="Accessories"
+                    >
+
+                    <div class="category-info">
+
+                        <h3>Accessories</h3>
+
+                        <span>Explore Collection ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <a href="pages/shop.html?category=Home" class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700"
+                        alt="Home Essentials"
+                    >
+
+                    <div class="category-info">
+
+                        <h3>Home Essentials</h3>
+
+                        <span>Explore Collection ↗</span>
+
+                    </div>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- FEATURED PRODUCTS -->
+
+        <section class="featured section-padding">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        HANDPICKED FOR YOU
+                    </span>
+
+                    <h2>Featured Collection</h2>
+
+                </div>
+
+                <a href="pages/shop.html" class="text-link">
+
+                    Shop All
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <div class="product-grid" id="featuredProducts">
+
+                <!-- Products loaded using JavaScript -->
+
+            </div>
+
+        </section>
+
+
+
+        <!-- BRAND STORY -->
+
+        <section class="brand-story" id="about">
+
+            <div class="story-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000"
+                    alt="Cartify lifestyle store"
+                >
+
+            </div>
+
+
+            <div class="story-content">
+
+                <span class="eyebrow">
+                    MORE THAN JUST SHOPPING
+                </span>
+
+                <h2>
+                    Good choices.<br>
+                    Beautiful living.
+                </h2>
+
+                <p>
+                    At Cartify, we believe shopping should feel effortless.
+                    Discover thoughtfully curated products that bring
+                    style, quality and simplicity into your everyday life.
+                </p>
+
+                <a href="pages/shop.html" class="primary-btn">
+
+                    Discover Cartify
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- NEWSLETTER -->
+
+        <section class="newsletter section-padding">
+
+            <span class="eyebrow">
+                STAY IN THE LOOP
+            </span>
+
+            <h2>
+                A little something<br>
+                good in your inbox.
+            </h2>
+
+            <p>
+                Get updates on new arrivals and exclusive collections.
+            </p>
+
+
+            <form class="newsletter-form" id="newsletterForm">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+                <button type="submit">
+                    Subscribe ↗
+                </button>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    cartify<span>.</span>
+                </a>
+
+                <p>
+                    A thoughtfully curated destination
+                    for everything you love.
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="pages/shop.html">Shop All</a>
+
+                <a href="#categories">Categories</a>
+
+                <a href="#about">Our Story</a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>Account</h4>
+
+                <a href="pages/login.html">Login / Register</a>
+
+                <a href="pages/account.html">My Account</a>
+
+                <a href="pages/orders.html">My Orders</a>
+
+                <a href="pages/wishlist.html">Wishlist</a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>Connect</h4>
+
+                <a href="#">Instagram</a>
+
+                <a href="#">Pinterest</a>
+
+                <a href="#">Contact Us</a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Cartify. All rights reserved.
+            </p>
+
+            <p>
+                Designed for better everyday living.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT FILES -->
+
+    <script src="js/products.js"></script>
+
+    <script src="js/script.js"></script>
+
+    <script src="js/auth.js"></script>
+
+
+</body>
+
+</html>

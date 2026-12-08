@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | CARTIFY</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE ₹999
+    </div>
+
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="../index.html" class="logo">
+            cartify<span>.</span>
+        </a>
+
+        <nav class="nav-links">
+
+            <a href="../index.html">Home</a>
+
+            <a href="shop.html">Shop</a>
+
+            <a href="../index.html#categories">Categories</a>
+
+            <a href="../index.html#about">Our Story</a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <a href="wishlist.html" aria-label="Wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="login.html" id="navAccountLink" aria-label="Login">
+                <i class="fa-regular fa-user"></i>
+                <span id="navUserName"></span>
+            </a>
+
+            <a href="cart.html" class="cart-link" aria-label="Shopping cart">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                <span id="cartCount">0</span>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- PAGE HEADER -->
+
+    <section class="shop-header">
+
+        <h1>Secure <span>Checkout</span></h1>
+
+        <p>ALMOST THERE. COMPLETE YOUR ORDER.</p>
+
+    </section>
+
+
+
+    <!-- CHECKOUT SECTION -->
+
+    <section class="checkout-section">
+
+        <form id="checkoutForm" class="checkout-form">
+
+
+            <!-- DELIVERY INFORMATION -->
+
+            <div class="checkout-details">
+
+                <span class="eyebrow">SHIPPING DETAILS</span>
+
+                <h2>Delivery Information</h2>
+
+
+                <div class="form-group">
+
+                    <label for="customerName">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customerEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="customerEmail"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customerPhone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        placeholder="Enter your phone number"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        autocomplete="tel"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customerAddress">Delivery Address</label>
+
+                    <textarea
+                        id="customerAddress"
+                        placeholder="House number, street, area..."
+                        autocomplete="street-address"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="customerCity">City</label>
+
+                        <input
+                            type="text"
+                            id="customerCity"
+                            placeholder="Enter city"
+                            autocomplete="address-level2"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerPincode">PIN Code</label>
+
+                        <input
+                            type="text"
+                            id="customerPincode"
+                            placeholder="6-digit PIN"
+                            pattern="[0-9]{6}"
+                            maxlength="6"
+                            autocomplete="postal-code"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="checkout-security">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <span>Your delivery information is used for this demo order.</span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ORDER SUMMARY -->
+
+            <div class="checkout-order">
+
+                <span class="eyebrow">YOUR PURCHASE</span>
+
+                <h2>Order Summary</h2>
+
+
+                <div id="checkoutItems"></div>
+
+
+                <hr>
+
+
+                <div class="summary-row">
+
+                    <span>Subtotal</span>
+
+                    <span id="checkoutSubtotal">₹0</span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Shipping</span>
+
+                    <span id="checkoutShipping">FREE</span>
+
+                </div>
+
+
+                <hr>
+
+
+                <div class="summary-row total-row">
+
+                    <span>Total</span>
+
+                    <span id="checkoutTotal">₹0</span>
+
+                </div>
+
+
+                <button type="submit" class="checkout-btn">
+                    PLACE ORDER
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+
+                <p class="checkout-note">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    Demo checkout – no payment details required.
+
+                </p>
+
+            </div>
+
+        </form>
+
+
+
+        <!-- EMPTY CART -->
+
+        <div id="checkoutEmpty" class="empty-message" style="display:none;">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <h2>Your cart is empty</h2>
+
+            <p>Add some products before proceeding to checkout.</p>
+
+            <a href="shop.html" class="primary-btn">
+                EXPLORE PRODUCTS
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+
+            <div class="footer-brand">
+
+                <a href="../index.html" class="logo">
+                    cartify<span>.</span>
+                </a>
+
+                <p>
+                    A thoughtfully curated destination
+                    for everything you love.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="shop.html">Shop All</a>
+
+                <a href="../index.html#categories">Categories</a>
+
+                <a href="../index.html#about">Our Story</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Account</h4>
+
+                <a href="login.html">Login / Register</a>
+
+                <a href="account.html">My Account</a>
+
+                <a href="orders.html">My Orders</a>
+
+                <a href="wishlist.html">Wishlist</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Connect</h4>
+
+                <a href="#">Instagram</a>
+
+                <a href="#">Contact Us</a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 CARTIFY. ALL RIGHTS RESERVED.</p>
+
+            <p>Designed for better everyday living.</p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/products.js"></script>
+
+    <script src="../js/checkout.js"></script>
+
+    <script src="../js/auth.js"></script>
+
+</body>
+
+</html>

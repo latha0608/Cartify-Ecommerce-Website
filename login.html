@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | CARTIFY</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/auth.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-page">
+
+        <div class="auth-visual">
+            <a href="../index.html" class="auth-logo">cartify<span>.</span></a>
+
+            <div class="auth-visual-content">
+                <p class="eyebrow">THE ART OF EVERYDAY LIVING</p>
+                <h1>Good things<br>are waiting<br><span>for you.</span></h1>
+                <p>Discover timeless essentials and make every day special.</p>
+            </div>
+
+            <div class="auth-visual-bottom">
+                <span>CURATED FOR YOUR LIFESTYLE</span>
+                <span>01 — CARTIFY</span>
+            </div>
+        </div>
+
+        <div class="auth-form-side">
+
+            <a href="../index.html" class="auth-back">
+                <i class="fas fa-arrow-left"></i> Back to shopping
+            </a>
+
+            <div class="auth-form-container">
+
+                <p class="eyebrow">WELCOME BACK</p>
+
+                <h2>Sign in to your<br><span>account.</span></h2>
+
+                <p class="auth-subtitle">
+                    Enter your details to access your CARTIFY account.
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="auth-input-group">
+                        <label for="loginEmail">Email Address</label>
+
+                        <div class="auth-input">
+                            <i class="far fa-envelope"></i>
+                            <input type="email" id="loginEmail"
+                                   placeholder="you@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="auth-input-group">
+                        <label for="loginPassword">Password</label>
+
+                        <div class="auth-input">
+                            <i class="fas fa-lock"></i>
+
+                            <input type="password" id="loginPassword"
+                                   placeholder="Enter your password" required>
+
+                            <button type="button" id="togglePassword"
+                                    class="password-toggle">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="auth-options">
+                        <label class="remember-option">
+                            <input type="checkbox" id="rememberMe">
+                            Remember me
+                        </label>
+
+                        <a href="#" id="forgotPassword">Forgot password?</a>
+                    </div>
+
+                    <p id="loginMessage" class="auth-message"></p>
+
+                    <button type="submit" class="auth-submit">
+                        SIGN IN <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+                <div class="auth-divider">
+                    <span>NEW TO CARTIFY?</span>
+                </div>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="register.html">Create an account</a>
+                </p>
+
+                <p class="auth-terms">
+                    By continuing, you agree to our Terms & Privacy Policy.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="../js/auth.js"></script>
+
+</body>
+</html>
